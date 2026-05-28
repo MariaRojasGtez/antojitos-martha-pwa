@@ -1,0 +1,597 @@
+
+/* BODY */
+
+body{
+    background-color:black;
+    margin:0;
+    padding:0;
+}
+
+/* HEADER */
+
+#header-nav{
+    background-color:black;
+    padding-top:15px;
+    padding-bottom:15px;
+}
+
+/* CONTENEDOR HEADER */
+
+.contenedor-header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* LOGO */
+
+.logo{
+    width:100px;
+    border-radius:50%;
+}
+
+/* INFO */
+
+.info{
+    flex:1;
+    margin-left:25px;
+}
+
+/* TITULO */
+
+.titulo{
+    color:#f5b400;
+    font-family:'Lobster', cursive;
+    font-size:45px;
+    margin:0;
+}
+
+/* VALORES */
+
+.valores{
+    display:flex;
+    gap:30px;
+}
+
+/* ITEMS */
+
+.item{
+    text-align:center;
+    color:white;
+}
+
+.item i{
+    font-size:26px;
+    color:#f5b400;
+}
+
+.linea{
+    width:40px;
+    height:2px;
+    background-color:#f5b400;
+    margin:5px auto;
+}
+
+.item p{
+    font-size:13px;
+}
+
+/* MENU */
+
+.menu-navegacion{
+    text-align:center;
+    margin-top:10px;
+}
+
+.menu-navegacion ul{
+    list-style:none;
+    padding:0;
+}
+
+.menu-navegacion li{
+    display:inline-block;
+    margin:0 25px;
+}
+
+.menu-navegacion a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+    position:relative;
+    transition:0.3s;
+}
+
+.menu-navegacion a:hover{
+    color:#f5b400;
+}
+
+.menu-navegacion a::after{
+    content:"";
+    width:0;
+    height:2px;
+    background:#f5b400;
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+.menu-navegacion a:hover::after{
+    width:100%;
+}
+
+/* BANNER */
+
+.banner{
+    background-image:url("../imagenes/portada.png");
+    background-size:cover;
+    background-position:center;
+    height:600px;
+    display:flex;
+    align-items:center;
+    padding-left:80px;
+}
+
+/* CONTENIDO */
+
+.contenido-banner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* TEXTO */
+
+.texto-banner{
+    font-size:50px;
+    color:#ff4646;
+    margin-bottom:20px;
+    font-family:'Anton', sans-serif;
+    line-height:1.1;
+}
+
+.texto-banner h2{
+    font-size:60px;
+    color:#ffcc00;
+    margin-bottom:20px;
+    font-family:'Anton', sans-serif;
+    line-height:1.1;
+}
+
+.texto-banner p{
+    font-size:22px;
+    margin-bottom:30px;
+}
+
+/* BOTON */
+
+.boton-menu{
+    background-color:#ffbc06;
+    color:black;
+    padding:20px 50px;
+    border-radius:30px;
+    text-decoration:none;
+    font-family:'Anton', sans-serif;
+    font-size:27px;
+    display:inline-block;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.boton-menu:hover{
+    background-color:white;
+    transform:scale(1.05);
+}
+
+/* NOSOTROS */
+
+.nosotros-pagina{
+    min-height:100vh;
+    background-color:black;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:60px;
+}
+
+.contenedor-nosotros{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:50px;
+    max-width:1200px;
+}
+
+.imagen-nosotros img{
+    width:450px;
+    height:500px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(245,180,0,0.3);
+}
+
+.caja-nosotros{
+    background-color:#111;
+    padding:50px;
+    border-radius:20px;
+    max-width:550px;
+    box-shadow:0 0 25px rgba(245,180,0,0.2);
+}
+
+.caja-nosotros h1{
+    color:#f5b400;
+    font-size:55px;
+    font-family:'Anton', sans-serif;
+    margin-bottom:25px;
+}
+
+.caja-nosotros p{
+    color:white;
+    font-size:35px;
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+/* BOTON REGRESAR */
+
+.boton-regresar{
+    background-color:#f5b400;
+    color:black;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+    font-size:18px;
+    transition:0.3s;
+    display:inline-block;
+    margin-top:50px;
+}
+
+.boton-regresar:hover{
+    background-color:white;
+    transform:scale(1.05);
+}
+
+/* GALERIA */
+
+.galeria{
+    background-color:black;
+    min-height:100vh;
+    text-align:center;
+    padding:60px;
+}
+
+.galeria h1{
+    color:#f5b400;
+    font-size:60px;
+    font-family:'Anton', sans-serif;
+    margin-bottom:20px;
+}
+
+.galeria p{
+    color:white;
+    font-size:20px;
+    margin-bottom:50px;
+}
+
+.contenedor-galeria{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:25px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.contenedor-galeria img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:0.4s;
+    box-shadow:0 0 15px rgba(245,180,0,0.2);
+}
+
+.contenedor-galeria img:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px rgba(245,180,0,0.5);
+}
+
+/* MENU */
+
+.menu-comida{
+    background-color:black;
+    min-height:100vh;
+    padding:60px;
+    text-align:center;
+}
+
+.menu-comida h1{
+    color:#f5b400;
+    font-size:60px;
+    font-family:'Anton', sans-serif;
+    margin-bottom:20px;
+}
+
+.menu-comida p{
+    color:white;
+    font-size:20px;
+    margin-bottom:50px;
+}
+
+.contenedor-menu{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
+}
+
+.card-menu{
+    background-color:#000000;
+    border-radius:20px;
+    overflow:hidden;
+    padding-bottom:30px;
+    transition:0.4s;
+    box-shadow:0 0 20px rgba(247,245,243,0.15);
+}
+
+.card-menu:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px rgba(245,180,0,0.4);
+}
+
+.card-menu img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    display:block;
+}
+
+.card-menu h2{
+    color:#f5b400;
+    margin-top:20px;
+    font-size:28px;
+}
+
+.card-menu p{
+    padding:0 20px;
+    font-size:16px;
+}
+
+.card-menu span{
+    color:#f5b400;
+    font-size:28px;
+    font-weight:bold;
+    display:block;
+    margin-top:15px;
+}
+
+/* CONTACTO */
+
+.contacto{
+    min-height:100vh;
+    background-color:black;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:50px;
+}
+
+.caja-contacto{
+    background-color:#111;
+    padding:60px;
+    border-radius:20px;
+    text-align:center;
+    max-width:700px;
+    width:100%;
+    box-shadow:0 0 25px rgba(245,180,0,0.2);
+}
+
+.caja-contacto h1{
+    color:#f5b400;
+    font-size:60px;
+    font-family:'Anton', sans-serif;
+    margin-bottom:20px;
+}
+
+.caja-contacto p{
+    color:white;
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.info-contacto i{
+    color:#f5b400;
+    margin-right:10px;
+}
+
+.mapa img{
+    width:100%;
+    border-radius:15px;
+    margin-top:30px;
+    margin-bottom:30px;
+}
+
+.boton-mapa{
+    background-color:#f5b400;
+    color:black;
+    padding:15px 35px;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    margin-bottom:60px;
+    transition:0.3s;
+}
+
+.boton-mapa:hover{
+    background-color:white;
+    transform:scale(1.05);
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    background-color:#25d366;
+    color:white;
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:35px;
+    text-decoration:none;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+    transition:0.3s;
+    z-index:1000;
+}
+
+.whatsapp:hover{
+    transform:scale(1.1);
+}
+
+/* BIENVENIDA */
+
+#bienvenida{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:3000;
+    animation:fade 0.5s;
+}
+
+.contenido-bienvenida{
+    background-color:#111;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(245,180,0,0.3);
+    max-width:400px;
+}
+
+.contenido-bienvenida h2{
+    color:#f5b400;
+    margin-bottom:15px;
+    font-size:40px;
+}
+
+.contenido-bienvenida p{
+    color:white;
+    margin-bottom:25px;
+    font-size:18px;
+}
+
+.contenido-bienvenida button{
+    background-color:#f5b400;
+    color:black;
+    border:none;
+    padding:12px 30px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contenido-bienvenida button:hover{
+    background-color:white;
+    transform:scale(1.05);
+}
+
+/* ANIMACION */
+
+@keyframes fade{
+
+    from{
+        opacity:0;
+    }
+
+    to{
+        opacity:1;
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width:768px){
+
+.contenedor-header{
+    flex-direction:column;
+    text-align:center;
+}
+
+.titulo{
+    font-size:32px;
+    margin-top:15px;
+}
+
+.valores{
+    flex-direction:column;
+    gap:20px;
+    margin-top:25px;
+}
+
+.menu-navegacion li{
+    display:block;
+    margin:15px 0;
+}
+
+.banner{
+    height:auto;
+    padding:50px 20px;
+    text-align:center;
+}
+
+.contenido-banner{
+    flex-direction:column;
+}
+
+.texto-banner h2{
+    font-size:38px;
+}
+
+.texto-banner p{
+    font-size:18px;
+}
+
+.contenedor-galeria{
+    grid-template-columns:1fr;
+}
+
+.contenedor-menu{
+    grid-template-columns:1fr;
+}
+
+.contenedor-nosotros{
+    flex-direction:column;
+    text-align:center;
+}
+
+.imagen-nosotros img{
+    width:100%;
+    max-width:350px;
+    margin-bottom:30px;
+}
+
+.caja-contacto{
+    padding:35px 25px;
+}
+
+.card-menu img{
+    height:220px;
+}
+
+}
+
+
